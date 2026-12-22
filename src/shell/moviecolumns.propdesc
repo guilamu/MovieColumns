@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<schema xmlns="http://schemas.microsoft.com/windows/2006/propertydescription" schemaVersion="1.0">
+  <propertyDescriptionList publisher="MovieColumns" product="MovieColumns">
+    <propertyDescription name="MovieColumns.Media.IMDb" formatID="{5C0E3A86-1F7B-4D29-8E64-9B2F7AC153D0}" propID="100">
+      <searchInfo inInvertedIndex="false" isColumn="false"/>
+      <typeInfo type="Double" multipleValues="false" isViewable="true" isInnate="true"/>
+      <labelInfo label="IMDb" sortDescription="LowestHighest"/>
+      <displayInfo displayType="Number" defaultSortDirection="Descending" alignment="Right" defaultColumnWidth="8"/>
+    </propertyDescription>
+    <propertyDescription name="MovieColumns.Media.Metacritic" formatID="{5C0E3A86-1F7B-4D29-8E64-9B2F7AC153D0}" propID="101">
+      <searchInfo inInvertedIndex="false" isColumn="false"/>
+      <typeInfo type="UInt32" multipleValues="false" isViewable="true" isInnate="true"/>
+      <labelInfo label="Metacritic" sortDescription="LowestHighest"/>
+      <displayInfo displayType="Number" defaultSortDirection="Descending" alignment="Right" defaultColumnWidth="10"/>
+    </propertyDescription>
+    <propertyDescription name="MovieColumns.Media.Votes" formatID="{5C0E3A86-1F7B-4D29-8E64-9B2F7AC153D0}" propID="102">
+      <searchInfo inInvertedIndex="false" isColumn="false"/>
+      <typeInfo type="UInt32" multipleValues="false" isViewable="true" isInnate="true"/>
+      <labelInfo label="IMDb votes" sortDescription="LowestHighest"/>
+      <displayInfo displayType="Number" defaultSortDirection="Descending" alignment="Right" defaultColumnWidth="10"/>
+    </propertyDescription>
+  </propertyDescriptionList>
+</schema>

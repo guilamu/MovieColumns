@@ -1,0 +1,6 @@
+LIBRARY moviecolumns
+EXPORTS
+  DllGetClassObject PRIVATE
+  DllCanUnloadNow PRIVATE
+  ProbeFile
+  ShowColumns

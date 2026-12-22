@@ -2,7 +2,7 @@
 
 Sortable **IMDb** and **Metacritic** columns for your movie files, right in Windows Explorer.
 
-![The MovieColumns window: movie folders, OMDb key and Install button](docs/window.png)
+![A movie folder in Explorer, sorted by IMDb rating, with the IMDb, Metacritic and IMDb votes columns](docs/columns.png)
 
 - Works with `.mkv`, `.webm`, `.mp4`, `.m4v`, `.mov` and `.avi` files.
 - Recognises movies from the file name, the year and the actual length of the video. Titles in any language listed by IMDb are fine.
@@ -16,6 +16,8 @@ Sortable **IMDb** and **Metacritic** columns for your movie files, right in Wind
 2. Add your movie folders.
 3. Optional: paste a [free OMDb key](https://www.omdbapi.com/apikey.aspx) to get the Metacritic column.
 4. Click **Install**, approve the administrator prompt, and let it work for a few minutes.
+
+![The MovieColumns window: movie folders, OMDb key and Install button](docs/window.png)
 
 You need 64-bit Windows 10 or 11, and about 1.5 GB of free space during the first update (300 MB afterwards).
 

@@ -334,7 +334,7 @@ namespace MovieColumns
                     if (w == null) continue;
                     string path = null;
                     try { path = w.Document.Folder.Self.Path; } catch (Exception) { }
-                    if (path != null && Directory.Exists(path)) open.Add(path);
+                    if (path != null && (path.StartsWith("::") || Directory.Exists(path))) open.Add(path);
                     try { w.Quit(); } catch (Exception) { }
                 }
             }
@@ -352,7 +352,7 @@ namespace MovieColumns
             }
             if (!back) Process.Start(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "explorer.exe"));
             Thread.Sleep(3000);
-            foreach (string path in open) OpenFolder(path);
+            foreach (string path in open) OpenFolder(path.StartsWith("::") ? "shell:" + path : path);   // "::{...}" = This PC, Recycle Bin...
         }
 
         static void OpenFolder(string path)

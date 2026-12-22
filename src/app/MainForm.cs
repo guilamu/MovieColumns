@@ -32,8 +32,8 @@ namespace MovieColumns
             AutoScaleMode = AutoScaleMode.Font;
             Icon = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
             StartPosition = FormStartPosition.CenterScreen;
-            MinimumSize = new Size(520, 470);
-            ClientSize = new Size(580, 460);
+            MinimumSize = new Size(520, 500);
+            ClientSize = new Size(580, 490);
 
             var grid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, Padding = new Padding(14) };
             grid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
@@ -74,13 +74,14 @@ namespace MovieColumns
             Link(corrections, "Fix a match", delegate { Updater.CreateCorrections(); Open(Data.Corrections); });
             Link(uninstall, "Uninstall", delegate { Uninstall(this); });
             links.Controls.AddRange(new Control[] { results, corrections, uninstall });
-            var buttons = new FlowLayoutPanel { AutoSize = true, WrapContents = false, Margin = Padding.Empty };
+            Row(grid, links, null, false);
+            var buttons = new FlowLayoutPanel { AutoSize = true, WrapContents = false, Margin = new Padding(0, 10, 0, 0), Anchor = AnchorStyles.Right };
             Prepare(show, "&Show the columns", ShowColumns);
             Prepare(main, "", Start);
             buttons.Controls.Add(show);
             buttons.Controls.Add(main);
             AcceptButton = main;
-            Row(grid, links, buttons, false);
+            Row(grid, buttons, null, false);    // both on rows of their own: next to each other they do not fit
 
             Settings s = Settings.Load();
             foreach (string f in s.Folders) folders.Items.Add(f);
